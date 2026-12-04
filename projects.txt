@@ -11,4 +11,4 @@ unit2=MediaPipe Solutions
 unit3=Teachable Machine, YOLO, Neural Style Transfer, Simple Chat App, Island Builder
 unit4=Ollama, Gemini
 unit5=N8N, OpenAI Agent, Claude Agent, OpenClaw, Hermes Agent
-unit6=Meta Muse, Manus CUE!, Hark Pro, OpenAI Dots, Grok Bot, Claude Duet
+unit6=https://share.gemini.google/QNhrUKEzgUd8
